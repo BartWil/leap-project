@@ -258,6 +258,28 @@
       responsibilities: ['Obecnie bez przypisanych zadań badawczych — etap nauki i wdrożenia'],
       exclusions: ['Samodzielna praca przed ustaleniem roli i ukończeniem odpowiedniego szkolenia']
     },
+    {
+      id: 'marcin-kuczynski', name: 'Marcin Kuczyński', slug: 'marcin-kuczynski',
+      primaryRole: 'Research Team Member / Second-Year Physiotherapy Student (GAMNS)', secondaryRoles: [],
+      teamCategories: ['Osoby w trakcie wdrożenia'], status: 'Onboarding',
+      availability: ['Do ustalenia'], backupMemberId: null, supervisorId: 'karol',
+      openTasksCount: 0, nextAssignmentId: null,
+      certifications: [],
+      notesPublic: 'Student II roku fizjoterapii w GAMNS. Obecnie bez przypisanych zadań badawczych.',
+      responsibilities: ['Obecnie bez przypisanych zadań badawczych — etap nauki i wdrożenia'],
+      exclusions: ['Samodzielna praca przed ustaleniem roli i ukończeniem odpowiedniego szkolenia']
+    },
+    {
+      id: 'kacper-matysiak', name: 'Kacper Matysiak', slug: 'kacper-matysiak',
+      primaryRole: 'Research Team Member / Researcher in Onboarding', secondaryRoles: [],
+      teamCategories: ['Osoby w trakcie wdrożenia'], status: 'Onboarding',
+      availability: ['Do ustalenia'], backupMemberId: null, supervisorId: 'karol',
+      openTasksCount: 0, nextAssignmentId: null,
+      certifications: [],
+      notesPublic: 'Nowy członek zespołu badawczego. Obecnie bez przypisanych zadań badawczych.',
+      responsibilities: ['Obecnie bez przypisanych zadań badawczych — etap nauki i wdrożenia'],
+      exclusions: ['Samodzielna praca przed ustaleniem roli i ukończeniem odpowiedniego szkolenia']
+    },
     ...[
       [1, 'Zuza Sroka', 'zuza-sroka'],
       [2, 'Zuzia Trzonkowska', 'zuzia-trzonkowska'],

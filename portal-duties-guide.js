@@ -238,4 +238,7 @@
       done: ['Każdy brak ma właściciela, termin i status.', 'Aktualne instrukcje mają numer wersji oraz datę.', 'Nierozwiązane problemy są widoczne dla kierownika projektu.']
     }
   };
+
+  window.LEAP_DUTY_GUIDES['marcin-kuczynski'] = window.LEAP_DUTY_GUIDES.oskar;
+  window.LEAP_DUTY_GUIDES['kacper-matysiak'] = window.LEAP_DUTY_GUIDES.oskar;
 })();
