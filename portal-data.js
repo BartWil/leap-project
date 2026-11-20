@@ -280,6 +280,17 @@
       responsibilities: ['Obecnie bez przypisanych zadań badawczych — etap nauki i wdrożenia'],
       exclusions: ['Samodzielna praca przed ustaleniem roli i ukończeniem odpowiedniego szkolenia']
     },
+    {
+      id: 'szymon-wolny', name: 'Szymon Wolny', slug: 'szymon-wolny',
+      primaryRole: 'Research Team Member / Fifth-Year Physiotherapy Student / Master\'s Student (GAMNS)', secondaryRoles: [],
+      teamCategories: ['Osoby w trakcie wdrożenia'], status: 'Onboarding',
+      availability: ['Do ustalenia'], backupMemberId: null, supervisorId: 'karol',
+      openTasksCount: 0, nextAssignmentId: null,
+      certifications: [],
+      notesPublic: 'Student V roku fizjoterapii i magistrant w GAMNS. Obecnie bez przypisanych zadań badawczych.',
+      responsibilities: ['Obecnie bez przypisanych zadań badawczych — etap nauki i wdrożenia'],
+      exclusions: ['Samodzielna praca przed ustaleniem roli i ukończeniem odpowiedniego szkolenia']
+    },
     ...[
       [1, 'Zuza Sroka', 'zuza-sroka'],
       [2, 'Zuzia Trzonkowska', 'zuzia-trzonkowska'],
