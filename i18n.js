@@ -149,6 +149,7 @@
     'Biomarkers, ultrasound, clinical presentation, and functional testing in youth athletes.': 'Biomarkery, ultrasonografia, obraz kliniczny i testy funkcjonalne u młodych sportowców.',
     'OSF · Prospective cohort': 'OSF · Kohorta prospektywna',
     'Twelve-month follow-up of recovery and return to sport.': 'Dwunastomiesięczna obserwacja powrotu do zdrowia i sportu.',
+    'OpenCap Procedures Lead': 'Koordynator procedur OpenCap',
     'Evidence synthesis and a theory-informed framework for apophyseal changes in youth sport.': 'Synteza dowodów i model teoretyczny zmian w obrębie apofiz w sporcie młodzieżowym.',
     'Experiences of patients, parents, and practitioners, and Polish adaptation of pediatric PROMs.': 'Doświadczenia pacjentów, rodziców i praktyków oraz polska adaptacja pediatrycznych PROM.',
     'Inter-rater reliability of standardized clinical tests and local swelling assessment.': 'Rzetelność między badaczami dla ustandaryzowanych testów klinicznych i oceny miejscowego obrzęku.',
